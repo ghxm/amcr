@@ -1,0 +1,47 @@
+{
+  "id": "652749380",
+  "artist": "Albert Ayler",
+  "album": "Albert Ayler: My Name Is Albert Ayler",
+  "year": 1963,
+  "apple_music_url": "https://music.apple.com/de/album/albert-ayler-my-name-is-albert-ayler/652749380",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b1/f4/ff/b1f4ff0d-2c84-51d7-1ed8-1845720ba1ad/cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "060403",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Introduction By Albert Ayler",
+      "duration_ms": 78040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/8b/42/608b4298-e6f6-181f-334c-56a621be699a/mzaf_18218278295566300111.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Bye, Bye, Blackbird",
+      "duration_ms": 439053,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/d7/1e/02d71e9b-9511-febd-08f2-227c5c6f630b/mzaf_7164963545008380922.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Billie's Bounce",
+      "duration_ms": 358040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/87/37/c4/8737c49c-f403-4ff4-147f-74367bf823b7/mzaf_3701642441952026426.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Summertime",
+      "duration_ms": 525040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/8b/b1/298bb10f-ca6b-c80f-004d-6c86b5aabf3b/mzaf_10541087720019894462.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "On Green Dolphin Street",
+      "duration_ms": 546040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/02/48/55/02485556-5ee0-db40-b54a-3fde9cf36b08/mzaf_2031831280267866645.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "C.t.",
+      "duration_ms": 718053,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9f/73/e8/9f73e89c-4d2b-f668-8f9d-96bd8605ab40/mzaf_6007637939474345184.plus.aac.p.m4a"
+    }
+  ]
+}
