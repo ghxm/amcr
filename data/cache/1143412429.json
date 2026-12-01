@@ -1,0 +1,101 @@
+{
+  "id": "1143412429",
+  "artist": "Verschiedene Interpret:innen",
+  "album": "Beauty: A Journey Through Jeremy Underground's Collection",
+  "year": 2016,
+  "apple_music_url": "https://music.apple.com/de/album/beauty-a-journey-through-jeremy-undergrounds-collection/1143412429",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9b/42/9c/9b429c55-b7f1-53b0-abf8-0e0ce799faa4/5050580656628.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "181517",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Mexican Summer",
+      "duration_ms": 184627,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5b/b4/c7/5bb4c7fe-016d-3c99-b4e0-3abe15bbc31d/mzaf_12977393781344670614.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Tudo Em Cima",
+      "duration_ms": 182453,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ef/ff/27/efff2782-75b0-39c8-8e5a-d0a90b7abfb1/mzaf_8463692140492739129.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Lay Back",
+      "duration_ms": 0,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview42/v4/79/7f/e3/797fe3b3-7bbe-4881-aa06-26fa06f2e6ca/mzaf_1276254602501978927.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Superstar",
+      "duration_ms": 364467,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/2d/18/ea2d18f9-0e87-6da2-1716-0a7719745ad3/mzaf_8553711983166657616.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Do Your Own Dance",
+      "duration_ms": 384147,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/c3/a0/8ec3a028-eaf7-263e-e726-743faa12d080/mzaf_13728120834838541529.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Let Love Flow On",
+      "duration_ms": 0,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/d3/85/2f/d3852f49-ef88-d01c-f9e4-40b94e41af59/mzaf_3855859518233851520.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Needing a Woman",
+      "duration_ms": 246360,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d7/05/a1/d705a18d-35c8-2cfc-06bf-f928372d52e6/mzaf_14589510229815983354.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Love You Girl",
+      "duration_ms": 172787,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e8/a5/9f/e8a59f0d-4617-fdc2-9bf1-800712d98288/mzaf_1419140316048892001.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Told You So",
+      "duration_ms": 0,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/5c/2b/da/5c2bdaf5-ecb5-d59c-b33b-9ffd6c78f60c/mzaf_978262799260411997.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Takin' My Time with You",
+      "duration_ms": 193533,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/62/b1/33/62b133ca-2ab3-0c8b-b8c5-2f035996fc18/mzaf_10220997044437848073.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "Stonedage",
+      "duration_ms": 222693,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a4/71/16/a47116af-7cc1-4a35-49aa-c195e2a9e198/mzaf_7575149727644677119.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "Hardly Need to Say",
+      "duration_ms": 264907,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c3/a3/0f/c3a30fa1-bc6a-85a0-dc65-7e781353f116/mzaf_15573908873415989458.plus.aac.p.m4a"
+    },
+    {
+      "n": 13,
+      "title": "Quicksand",
+      "duration_ms": 304747,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/6b/01/ff/6b01ffb6-4d0b-808a-1e20-0461b4213319/mzaf_6455180814460410633.plus.aac.p.m4a"
+    },
+    {
+      "n": 14,
+      "title": "Unity",
+      "duration_ms": 258733,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d6/d4/41/d6d441cf-d09e-908a-471d-e3548e9ce6fc/mzaf_18083137070125023354.plus.aac.p.m4a"
+    },
+    {
+      "n": 15,
+      "title": "Beauty: A Journey Through Jeremy Underground's Collection (Continuous Mix)",
+      "duration_ms": 0,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview62/v4/18/09/73/1809732d-55b8-308f-2f0b-c8e20f56f6ca/mzaf_7332819354544983517.plus.aac.p.m4a"
+    }
+  ]
+}
