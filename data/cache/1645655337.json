@@ -1,0 +1,29 @@
+{
+  "id": "1645655337",
+  "artist": "Nickodemus",
+  "album": "Mystic Molay (feat. Hassan Ben Jaafer & Innov Gnawa) - Single",
+  "year": 2017,
+  "apple_music_url": "https://music.apple.com/de/album/mystic-molay-feat-hassan-ben-jaafer-innov-gnawa-single/1645655337",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/0a/b3/3a/0ab33af1-42d5-b1d5-a88a-c7983a8b2000/191515406156.png/{w}x{h}bb.jpg",
+  "artwork_bg_color": "744d2c",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Mystic Molay (feat. Hassan Ben Jaafer & Innov Gnawa)",
+      "duration_ms": 241925,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/23/cc/4b/23cc4b83-1deb-edf2-85de-1e74f0d69a33/mzaf_4820792508673966713.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Mystic Molay (feat. Hassan Ben Jaafer & Innov Gnawa) [Aroop Roy Remix]",
+      "duration_ms": 404512,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/c2/14/51/c21451ec-506e-8b00-df07-6023dbc31d02/mzaf_385868094414842518.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Mystic Molay (feat. Hassan Ben Jaafer & Innov Gnawa) [Umoja Remix]",
+      "duration_ms": 318877,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/9b/1e/61/9b1e6109-4685-b69f-4266-4d597f9ebb4e/mzaf_6624032195347875691.plus.aac.p.m4a"
+    }
+  ]
+}
