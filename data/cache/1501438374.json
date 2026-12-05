@@ -1,0 +1,89 @@
+{
+  "id": "1501438374",
+  "artist": "Eartheater",
+  "album": "Irisiri",
+  "year": 2018,
+  "apple_music_url": "https://music.apple.com/de/album/irisiri/1501438374",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/1c/35/e8/1c35e876-3c3a-d975-d2bc-d522ebb9e81d/cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "000000",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Peripheral",
+      "duration_ms": 184169,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/c4/df/c7c4dfb8-a456-389c-d27e-1fb4bc2b0609/mzaf_12817668155992303591.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Inclined",
+      "duration_ms": 152000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/cd/dc/78cddc29-d3ca-0a87-53df-e1dd28d16704/mzaf_8393521883160616768.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Not Worried",
+      "duration_ms": 152000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/09/f1/2809f1c0-d58c-24f1-8ad3-95deffb81ab3/mzaf_17056303460702488574.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Inkling",
+      "duration_ms": 122383,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/75/46/8775464c-8ad5-762f-4118-dae442ba7717/mzaf_10394450226611748630.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Inhale Baby (feat. Odwalla1221)",
+      "duration_ms": 182000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/66/22/776622d0-04a6-e627-039f-7115c5e7ff5f/mzaf_16555720948377918351.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Curtains",
+      "duration_ms": 180335,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/e2/61/efe2615e-3f17-5a6c-7020-465e532b9b98/mzaf_10681124648781073451.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Slyly Child",
+      "duration_ms": 144500,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/ca/95/b6ca9521-b980-d5d4-931b-b72cb7d2866f/mzaf_6194220978433128172.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Switch",
+      "duration_ms": 277117,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/f5/b7/36f5b7fa-0891-b0ff-bd29-3df5473e31c9/mzaf_15081098675647390509.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Trespasses",
+      "duration_ms": 295235,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/8b/9d/808b9d53-1497-b88b-3444-d80113dd07b8/mzaf_6283136722050320078.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "MMXXX (feat. Moor Mother)",
+      "duration_ms": 151470,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/cf/78/6dcf784f-c811-2820-a348-02a0d769f2c8/mzaf_6110859923341528950.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "C.L.I.T.",
+      "duration_ms": 236283,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/52/d0/d652d08c-6160-924c-d247-ad26196aa0d5/mzaf_15275029148133289961.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "OS In Vitro",
+      "duration_ms": 106399,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5c/03/eb/5c03eb18-62f3-b2a2-c4c6-8b6388ac9ac9/mzaf_3668816136134327468.plus.aac.p.m4a"
+    },
+    {
+      "n": 13,
+      "title": "Claustra",
+      "duration_ms": 289315,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/af/db/51afdb2c-555a-c44c-e6c3-dc0199853e20/mzaf_17450614126112977576.plus.aac.p.m4a"
+    }
+  ]
+}
