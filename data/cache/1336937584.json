@@ -1,0 +1,65 @@
+{
+  "id": "1336937584",
+  "artist": "Ebo Taylor",
+  "album": "Yen Ara",
+  "year": 2018,
+  "apple_music_url": "https://music.apple.com/de/album/yen-ara/1336937584",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/dc/ab/0d/dcab0d9b-7226-fb08-a96d-cf5c4dc7615f/cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "004f57",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Poverty No Good",
+      "duration_ms": 274160,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/81/75/c4/8175c47a-55f2-56a3-7f0e-95ea95f6989b/mzaf_630585595979304161.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Mumudey Mumudey",
+      "duration_ms": 279747,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/f6/33/4af633eb-68c6-1498-9a20-60000919ac85/mzaf_2621914543961319598.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Krumandey",
+      "duration_ms": 216187,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/28/1b/99/281b9958-9696-0f7e-c083-8e588f9c2e0d/mzaf_9497234841898643248.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Aboa Kyirbin",
+      "duration_ms": 309427,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f3/d1/9d/f3d19d72-2f7b-3f60-1e1a-9d521da52140/mzaf_13568151347911940260.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Mind Your Own Business",
+      "duration_ms": 313867,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/93/cf/94/93cf94a4-4d1c-673c-71d7-aa1bc0ef68a0/mzaf_1096357269488357103.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Ankoma'm",
+      "duration_ms": 319973,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4f/3a/65/4f3a6515-c846-29fc-39f8-ce181e501287/mzaf_17502738106990302249.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Abenkwan Puchaa",
+      "duration_ms": 230760,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c1/7e/6a/c17e6a8d-62e9-44c2-4254-dcab700b6249/mzaf_10078440691161915877.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Yen Ara",
+      "duration_ms": 190933,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ec/64/38/ec643858-d923-4f70-21c8-3ddf17d8125a/mzaf_3578002902102163415.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Aba Yaa",
+      "duration_ms": 319080,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d9/80/0b/d9800b46-8072-4ff0-75d2-10a063b1a5d2/mzaf_9375876361204200239.plus.aac.p.m4a"
+    }
+  ]
+}
