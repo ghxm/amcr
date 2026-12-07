@@ -1,0 +1,47 @@
+{
+  "id": "415665708",
+  "artist": "Ini Kamoze",
+  "album": "Ini Kamoze",
+  "year": 1984,
+  "apple_music_url": "https://music.apple.com/de/album/ini-kamoze/415665708",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4b/55/58/4b555815-52a8-eabb-bbde-6b72cadf3148/189129000051_cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "fef8da",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Trouble You a Trouble Me",
+      "duration_ms": 197040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/73/4e/cb734e06-92b7-d6fb-6290-357e5351c651/mzaf_1849264407995535507.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "World-a-Reggae",
+      "duration_ms": 230040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/7c/dd/af7cdd7b-86e6-9cda-18e1-3c07d81af345/mzaf_13692180481372679463.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Them Thing Deh",
+      "duration_ms": 224880,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/e0/0d/c0e00d4a-8bb5-a8a0-c63e-179872ba3aa3/mzaf_167135604808004165.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Reggae General",
+      "duration_ms": 245400,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/30/fe/b130fe82-78fa-5a3c-1cdf-7aa5a210f124/mzaf_9453741136030273180.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Wings With Me",
+      "duration_ms": 299760,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/a6/95/0aa69545-64ee-2bf0-9d5d-372dc94da807/mzaf_5500473684585614873.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Hail MI Idren",
+      "duration_ms": 276840,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/4a/76/254a766b-66ea-e80a-07ba-0174991fe808/mzaf_8958266703966798787.plus.aac.p.m4a"
+    }
+  ]
+}
