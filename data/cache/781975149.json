@@ -1,0 +1,47 @@
+{
+  "id": "781975149",
+  "artist": "Technicolor Hearts",
+  "album": "Under the Big Blue Umbrella Sky - EP",
+  "year": 2013,
+  "apple_music_url": "https://music.apple.com/de/album/under-the-big-blue-umbrella-sky-ep/781975149",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/f1/3c/ec/f13cec1f-fabf-67c6-fe6d-4d2865fce10c/884501998765.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "1c437d",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Pretty",
+      "duration_ms": 251013,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/19/6d/34/196d34ee-3740-b550-4372-4a9a41fa40f3/mzaf_528746283219338754.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Chicago",
+      "duration_ms": 331507,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/23/7a/29/237a29d0-230c-ded4-57ad-3e5043263c74/mzaf_6856599405251461832.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Chorus of Friends",
+      "duration_ms": 301973,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/da/61/78/da61784a-1f0f-f237-9204-45196e402fdc/mzaf_8463853671499458423.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Corpus Christi",
+      "duration_ms": 306267,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music4/v4/89/62/41/8962411f-1da1-4368-25fc-9a8d1bba1904/mzaf_7010463306906403153.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Pocahaunted",
+      "duration_ms": 268973,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/af/16/49/af164932-fa54-362a-63de-09559af8e9cc/mzaf_9053216961749815687.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Hot Air Balloons",
+      "duration_ms": 250760,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/07/8c/18/078c18df-eb69-db16-8b16-8af6951050ac/mzaf_6966231814641384121.plus.aac.p.m4a"
+    }
+  ]
+}
