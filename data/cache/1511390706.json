@@ -1,0 +1,65 @@
+{
+  "id": "1511390706",
+  "artist": "Piotr Kurek",
+  "album": "A Sacrifice Shall Be Made / All the Wicked Scenes",
+  "year": 2020,
+  "apple_music_url": "https://music.apple.com/de/album/a-sacrifice-shall-be-made-all-the-wicked-scenes/1511390706",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/88/a7/35/88a73515-8f8a-ae1d-bb06-b5982ce6fea0/artwork.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "efeee9",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "A New Story",
+      "duration_ms": 213759,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/7f/1a/497f1a1b-7e0b-113a-c95d-ec2121b1102b/mzaf_1023267976231259280.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Paper Tigers",
+      "duration_ms": 353592,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ac/ca/6e/acca6e59-6da8-4bae-c774-c18685a70286/mzaf_6779463347589105599.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Ta Sha Si Le Ta",
+      "duration_ms": 423467,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d3/e7/ea/d3e7eab9-7daf-0fbf-b2f8-062931268a5c/mzaf_1773798944334230938.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Falling",
+      "duration_ms": 255613,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/47/62/f5/4762f5b4-a8f0-6eb8-ea45-8c18986f82cc/mzaf_11644043654780443356.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Dances",
+      "duration_ms": 378144,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c7/14/f8/c714f80d-5e47-207f-02ad-4b867aad8210/mzaf_2301093937957051043.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Sacrifice Shall Be Made",
+      "duration_ms": 226904,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d3/8d/c8/d38dc81b-90c0-ac8e-eb34-dd99894e63b7/mzaf_11701692089250471745.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Golden Calf",
+      "duration_ms": 182000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/96/2e/3c/962e3c33-a2e7-26bb-6e4b-d431528f2c07/mzaf_2873359254096354178.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Interval",
+      "duration_ms": 213500,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/66/54/04/66540404-aa6d-2d6e-ce0a-9dcf91da9890/mzaf_13023611522146369373.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Xiake",
+      "duration_ms": 262418,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/97/77/5c/97775c4d-4ae7-3b36-091a-f9ea0d2b41b4/mzaf_5416935426597771705.plus.aac.p.m4a"
+    }
+  ]
+}
