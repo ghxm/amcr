@@ -1,0 +1,95 @@
+{
+  "id": "1495878585",
+  "artist": "Verschiedene Interpret:innen",
+  "album": "Field Works: Ultrasonic",
+  "year": 2020,
+  "apple_music_url": "https://music.apple.com/de/album/field-works-ultrasonic/1495878585",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/e8/d4/57e8d430-5867-df61-05a2-f9f2ca3579e2/656605334264.png/{w}x{h}bb.jpg",
+  "artwork_bg_color": "47403d",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Dusk Tempi",
+      "duration_ms": 360427,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/99/ff/ec/99ffec7d-c829-f46b-e1d2-90f534ce65a8/mzaf_9744780173766629195.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Silver Secrets",
+      "duration_ms": 316574,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1b/67/27/1b672728-19fa-dbe3-cc75-dee7c836df7b/mzaf_15540994152461247955.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Night Swimming",
+      "duration_ms": 368000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/f9/93/84/f993849a-887f-755b-3448-51a7bce2988e/mzaf_13447047369312292824.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Kelelawar",
+      "duration_ms": 233404,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c4/bc/c4/c4bcc48e-8ca9-d8bb-86f0-b8ffd90b922e/mzaf_16997502941541077155.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Sodalis",
+      "duration_ms": 219186,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/cd/11/0ccd11bd-bed7-8567-66cf-1c4f9591c569/mzaf_16737177706685981687.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Echo Affinity",
+      "duration_ms": 337266,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8c/b5/05/8cb50504-335c-c398-1617-e351ac8073c5/mzaf_5809248503584867508.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "A Place Both Wonderful and Strange",
+      "duration_ms": 240624,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/00/1c/cc/001ccc1d-672e-22d8-c456-07fa14fde4de/mzaf_6427246660524579630.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Music for a Room with Vaulted Ceiling",
+      "duration_ms": 369873,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/65/e3/2f/65e32f74-0dfc-cbff-f1bb-024d4b6ef802/mzaf_9052744288675286414.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Marion",
+      "duration_ms": 255833,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cb/25/0a/cb250a9d-5b6f-4b2d-c659-e6c49749965b/mzaf_17621571919313964938.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Night Vision, It Touched My Neck",
+      "duration_ms": 200102,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/33/50/0933500f-60dc-3261-f9d1-8bca2c382fa9/mzaf_3306867526807895462.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "Indiana Blindfold",
+      "duration_ms": 280000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e4/88/b0/e488b0f8-5570-d86f-47f6-ae07fe9b0aae/mzaf_2935172913063159206.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "The Circle",
+      "duration_ms": 397635,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/de/32/45/de324541-de4e-0f2b-298d-f7d77b2f517a/mzaf_14048262032791977244.plus.aac.p.m4a"
+    },
+    {
+      "n": 13,
+      "title": "Torpor",
+      "duration_ms": 500809,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a2/4a/a2/a24aa270-c003-60d6-0456-600f69ec6e7f/mzaf_8802135790060690021.plus.aac.p.m4a"
+    },
+    {
+      "n": 14,
+      "title": "Between the Hawthorn and Extinction",
+      "duration_ms": 269295,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3b/c3/87/3bc38730-5a91-7bd0-495f-e20b8e15519e/mzaf_4353935579237408364.plus.aac.p.m4a"
+    }
+  ]
+}
