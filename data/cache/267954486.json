@@ -1,0 +1,83 @@
+{
+  "id": "267954486",
+  "artist": "Britney Spears",
+  "album": "Oops!...I Did It Again",
+  "year": 2000,
+  "apple_music_url": "https://music.apple.com/de/album/oops-i-did-it-again/267954486",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/9d/97/d59d9769-1369-854f-1681-4901a6d8361b/012414170422.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "a56933",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Oops!…I Did It Again",
+      "duration_ms": 211160,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/fa/77/d8fa770b-a342-c0e9-9af2-8807c8e236b8/mzaf_16428789446546576226.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Stronger",
+      "duration_ms": 203000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/39/f1/6739f184-89d9-4594-513e-62b15c2ca63c/mzaf_3223653369358724164.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Don't Go Knockin' On My Door",
+      "duration_ms": 223533,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/d0/1a/1dd01a0f-de44-635d-eb7a-9aad344b45bf/mzaf_8302914353173080122.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "(I Can't Get No) Satisfaction",
+      "duration_ms": 263453,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/6e/69/6c6e695f-0a56-8a15-db29-a4a2bc01060e/mzaf_4103314537775236392.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Don't Let Me Be the Last to Know",
+      "duration_ms": 230933,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/fb/16/b3fb162b-596a-094f-6602-0729645715ff/mzaf_9764443786314384471.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "What U See (Is What U Get)",
+      "duration_ms": 216707,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/49/c9/ba49c966-e42f-c6e2-2258-2d4ce0658e4b/mzaf_7749162986474775589.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Lucky",
+      "duration_ms": 206227,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/0b/d6/a50bd60b-7295-1351-9f52-230bf4f8638c/mzaf_15075916858908336688.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "One Kiss from You",
+      "duration_ms": 203280,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/03/c2/ea03c28e-0ebc-0f92-423b-d7010d4c8117/mzaf_11915216398213260846.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Where Are You Now",
+      "duration_ms": 279387,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/77/12/d4771231-f59f-1511-8cd7-36b3c907d25b/mzaf_880699876819176859.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Can't Make You Love Me",
+      "duration_ms": 197187,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/99/cf/7999cf73-a938-b4ef-8bc8-fb5bdab3317c/mzaf_434111770475576670.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "When Your Eyes Say It",
+      "duration_ms": 269773,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/f7/91/b9f7910a-eaae-7d19-6457-96f1440141ae/mzaf_15431056384418470534.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "Dear Diary",
+      "duration_ms": 166653,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8c/59/95/8c599592-cea0-29dc-7630-7527b121896e/mzaf_5061263725373660083.plus.aac.p.m4a"
+    }
+  ]
+}
