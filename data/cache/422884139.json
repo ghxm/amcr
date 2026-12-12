@@ -1,0 +1,47 @@
+{
+  "id": "422884139",
+  "artist": "Chihei Hatakeyama",
+  "album": "Variations",
+  "year": 2010,
+  "apple_music_url": "https://music.apple.com/de/album/variations/422884139",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/52/05/19/520519a5-918c-8a8f-84c3-fd8db81bbf9c/cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "bdbfcb",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Variation for Electric Guitar I",
+      "duration_ms": 401413,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/02/e6/a2/02e6a2ed-2bc8-e975-e98d-945e0201b0bd/mzaf_14645683674194169366.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Variation for Piano I",
+      "duration_ms": 502253,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5e/e8/95/5ee8950f-dedb-5034-6b17-5f93613ad043/mzaf_6923674438405961472.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Variation for Electric Guitar II",
+      "duration_ms": 0,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/24/2c/20/mzm.zqskjeep.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Variation for Piano II",
+      "duration_ms": 566907,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/49/13/b0/4913b0a1-14f4-37b4-adbc-fbe94ab9aa5b/mzaf_3748869340181748974.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Variation for Electric Guitar and Vibraphone",
+      "duration_ms": 0,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/f0/f9/2b/mzm.dfwbaxrt.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Variation for Piano III",
+      "duration_ms": 342667,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/48/13/71/mzm.oqcsolao.aac.p.m4a"
+    }
+  ]
+}
