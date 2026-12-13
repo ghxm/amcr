@@ -1,0 +1,59 @@
+{
+  "id": "1480705155",
+  "artist": "Lee Gamble",
+  "album": "Exhaust",
+  "year": 2019,
+  "apple_music_url": "https://music.apple.com/de/album/exhaust/1480705155",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/e3/a4/fee3a408-f408-849a-1eab-47fd7719e355/5055869593502.png/{w}x{h}bb.jpg",
+  "artwork_bg_color": "090a0a",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Cream",
+      "duration_ms": 66093,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/51/2f/9a/512f9af1-16f6-8398-634c-61b250c0097e/mzaf_3099644159527854355.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Envenom",
+      "duration_ms": 242680,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/51/ef/38/51ef3860-e2d9-5622-3662-ae2c5c35b6dd/mzaf_409427339963536004.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Glue",
+      "duration_ms": 205227,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/3c/4a/2d/3c4a2d53-a6fb-f47c-a9bd-7d75c2037033/mzaf_16232056524460026613.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Naja",
+      "duration_ms": 291947,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ac/b3/51/acb35105-75a0-4ba8-859d-6c073016668d/mzaf_4403521380162149513.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Tyre",
+      "duration_ms": 205080,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/a2/30/36/a23036ed-b288-8bdc-de32-8b1b623dc2ce/mzaf_17654126728083536446.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Switches",
+      "duration_ms": 224213,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/4e/00/e1/4e00e19d-6e3c-e4a5-df1a-42409b8947d4/mzaf_8531039323621578510.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Shards",
+      "duration_ms": 150893,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/8e/3f/73/8e3f7312-7a8a-729c-142c-a52363e874c9/mzaf_11706774704162019508.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Saccades",
+      "duration_ms": 248613,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f1/21/a1/f121a1ca-5c6b-2aff-7ed0-8bfe7c4a06b0/mzaf_11847028185207401136.plus.aac.p.m4a"
+    }
+  ]
+}
