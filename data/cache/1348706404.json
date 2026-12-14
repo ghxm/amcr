@@ -1,0 +1,71 @@
+{
+  "id": "1348706404",
+  "artist": "DJ Lycox",
+  "album": "Sonhos & Pesadelos",
+  "year": 2017,
+  "apple_music_url": "https://music.apple.com/de/album/sonhos-pesadelos/1348706404",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d6/f0/79/d6f079d8-9d61-38cc-7dd3-5af392b33cf5/634457485990.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "ffffff",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Weekend",
+      "duration_ms": 124724,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ed/fa/1b/edfa1be6-533d-4c3e-ca26-f2a97f0f6910/mzaf_2658649806900963029.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Galinha",
+      "duration_ms": 189677,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/45/25/3f/45253fca-6717-3176-b583-727106f9cb12/mzaf_10447655627743985383.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Domingo Abençoado",
+      "duration_ms": 120176,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/df/3c/2b/df3c2b99-8887-4eb1-a1fe-63662ffcb946/mzaf_12138535598178815809.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Virgin Island",
+      "duration_ms": 123760,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d7/9e/7f/d79e7fcd-386c-2a06-8179-dc2e34a76caa/mzaf_1212435910982907864.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Nichako",
+      "duration_ms": 209121,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/64/6a/b0/646ab000-9313-eaa0-6afb-2b5c276a7574/mzaf_6057804091461059122.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "La Java",
+      "duration_ms": 213812,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/32/6b/61/326b6140-c631-391f-65e7-967037df0b1b/mzaf_7272319715565559131.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Parabens Mo Baba",
+      "duration_ms": 138095,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/c7/c5/c4/c7c5c46b-9c5a-28ca-8420-7c056861b2ed/mzaf_12942744713592735228.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Quarteto Fantástico",
+      "duration_ms": 127331,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/ea/e2/4c/eae24c1d-e15c-2d86-2914-aebd20ca71aa/mzaf_1537345364946624412.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Sky",
+      "duration_ms": 166154,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8b/a2/73/8ba27334-17b7-7aad-396d-d1f29cc87197/mzaf_11337756341314729912.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Solteiro",
+      "duration_ms": 246937,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/31/5a/15/315a15f2-fec5-25e2-cbca-38d32776e931/mzaf_10790462803354190974.plus.aac.p.m4a"
+    }
+  ]
+}
