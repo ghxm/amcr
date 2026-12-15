@@ -1,0 +1,35 @@
+{
+  "id": "981105723",
+  "artist": "James Holden, Floating Points & Maalem Mahmoud Guinia",
+  "album": "Marhaba",
+  "year": 2015,
+  "apple_music_url": "https://music.apple.com/de/album/marhaba/981105723",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/18/3d/ef/183def0e-54bd-df66-25ab-e17d60507159/cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "9a241d",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Mimoun Marhaba",
+      "duration_ms": 498971,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/1e/ab/26/1eab26b1-af56-a541-e02e-156cc81a2df6/mzaf_11422470989006189836.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Bania",
+      "duration_ms": 708642,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/5c/fe/e75cfe5e-89cf-d568-920b-a527ef118d99/mzaf_2722713300222904328.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Marhaba",
+      "duration_ms": 732132,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ac/a7/5a/aca75a81-63be-908c-c3f8-faacf29983e2/mzaf_17329286239734890948.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Toro Toro Torko Lila",
+      "duration_ms": 680898,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/41/b8/ce/41b8ce0c-fab7-3011-70f3-f20dd1cd38d8/mzaf_14466269375118613754.plus.aac.p.m4a"
+    }
+  ]
+}
