@@ -1,0 +1,89 @@
+{
+  "id": "913726094",
+  "artist": "Have A Nice Life",
+  "album": "Deathconsciousness",
+  "year": 2008,
+  "apple_music_url": "https://music.apple.com/de/album/deathconsciousness/913726094",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dd/6f/aa/dd6faa7e-c8be-2cca-30b9-678405e978b6/723175699267.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "010101",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "A Quick One Before the Eternal Worm Devours Connecticut",
+      "duration_ms": 472696,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/ed/07/60ed07ee-14aa-98fe-71df-4b914731abaf/mzaf_880524626635375021.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Bloodhail",
+      "duration_ms": 338000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/36/f9/9636f956-246d-bfa6-9dd0-9fa39b8f7bbd/mzaf_5139944840910240395.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "The Big Gloom",
+      "duration_ms": 483957,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/0d/fa/070dfac5-fb72-77f4-5023-ef5158ddf0a2/mzaf_12340684052981253585.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Hunter",
+      "duration_ms": 583160,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/46/95/6b469569-fa44-0c64-cbe1-58bcc5c0c304/mzaf_4993055151079376611.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Telephony",
+      "duration_ms": 276000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/f5/7a/32f57af3-ca43-1ea9-d7ef-22a87b40bb1e/mzaf_7753568334594112559.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Who Would Leave Their Son Out In the Sun?",
+      "duration_ms": 317040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/15/bd/0515bde0-bc30-6bed-125f-6384f1ad216b/mzaf_13617213016827657494.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "There Is No Food",
+      "duration_ms": 240040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/04/3d/aa043da5-6747-4c97-139a-17df4be26f90/mzaf_8700030594272284777.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Waiting For Black Metal Records To Come In the Mail",
+      "duration_ms": 375000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/f9/b7/35f9b7d6-9ee2-18d7-5bce-bb24d066edfd/mzaf_8688903717514120975.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Holy Fucking Shit: 40,000",
+      "duration_ms": 386500,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/3e/e2/f83ee26c-b4e2-adc9-d6f7-b283c6f84333/mzaf_4624045756427980734.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "The Future",
+      "duration_ms": 228000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/4c/49/e94c49ef-1d50-b076-ce15-664c43078274/mzaf_4375335210119848100.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "Deep, Deep",
+      "duration_ms": 323556,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/52/a6/ef52a6e2-ecc2-523c-392d-ba7957b49081/mzaf_13898593030725510517.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "I Don't Love",
+      "duration_ms": 366657,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/58/fb/4858fb9a-846e-cc77-b0eb-8dde68b3cfc8/mzaf_15122092747668546759.plus.aac.p.m4a"
+    },
+    {
+      "n": 13,
+      "title": "Earthmover",
+      "duration_ms": 688000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/b9/6a/f6b96a78-02fb-47c0-957c-d80679ec97a2/mzaf_7408004174448970009.plus.aac.p.m4a"
+    }
+  ]
+}
