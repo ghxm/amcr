@@ -1,0 +1,113 @@
+{
+  "id": "706186757",
+  "artist": "Viktor Vaughn",
+  "album": "Vaudeville Villain",
+  "year": 2003,
+  "apple_music_url": "https://music.apple.com/de/album/vaudeville-villain/706186757",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/fb/56/f7/fb56f7cb-967f-09f3-ebbe-311f84ea02e0/888003017191.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "000000",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Overture",
+      "duration_ms": 34787,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/5f/a6/d45fa630-b6f6-1af5-c637-4eb7e80c8305/mzaf_7572262482140874816.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Vaudeville Villain",
+      "duration_ms": 151773,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/da/8c/b0da8ca8-74e6-4b2e-75ff-4af8b19062ba/mzaf_14768623371801149933.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Lickupon",
+      "duration_ms": 164427,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/e7/da/e0e7da0e-e17c-4595-c2f9-0e0b67e4166f/mzaf_3455792050898869027.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "The Drop",
+      "duration_ms": 205733,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/19/b2/f319b2f7-9ac7-33c8-a5bc-7238c4310887/mzaf_11427271972587012523.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Lactose and Lecithin",
+      "duration_ms": 154587,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/a9/f4/73a9f488-2355-3549-8632-52d3c97eb774/mzaf_9924625265313534389.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "A Dead Mouse",
+      "duration_ms": 235933,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/79/95/4b799537-2317-2c5e-28a5-9b85eaabd2b0/mzaf_2852984992765210827.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Open Mic Nite, Pt. 1 (feat. Lord Sear, Benn Grimm as Brother Sambuca, Rodan as Dr. Moraue, & Louis Logic as Himself)",
+      "duration_ms": 249333,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/8d/f7/898df7b3-2ba2-bdcd-e568-2134f58a0617/mzaf_14421451206564900172.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Raedawn",
+      "duration_ms": 180600,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/ae/d9/eeaed93a-c6cb-7d3b-84a9-1a3ece6cb135/mzaf_789128830821265676.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Can I Watch? (feat. Apani B as Nikki)",
+      "duration_ms": 267440,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/93/8a/68938a76-5b0d-341e-827b-caec26175426/mzaf_2342049652695715019.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Saliva",
+      "duration_ms": 148827,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/fb/88/9bfb889e-49b8-c72d-0071-d5903693a219/mzaf_16989829510539580661.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "A Modern Day Mugging",
+      "duration_ms": 163787,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/6a/1a/606a1a25-a608-6bf5-a132-48b9e41d5b55/mzaf_7426005223504112990.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "Open Mic Nite, Pt. 2 (feat. Lord Sear & Hydro)",
+      "duration_ms": 193320,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/e3/ac/63e3acd3-3892-99dd-cf83-ff86f8cbec45/mzaf_893678013781361027.plus.aac.p.m4a"
+    },
+    {
+      "n": 13,
+      "title": "Never Dead (feat. M. Sayyid as Curis Strifer)",
+      "duration_ms": 207373,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/15/0c/82150c13-0354-aba6-6b12-070f0c8b7e23/mzaf_1849591139089791030.plus.aac.p.m4a"
+    },
+    {
+      "n": 14,
+      "title": "Popsnot",
+      "duration_ms": 279440,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/c3/70/cdc3701f-f930-9524-7ae9-2f526ebbd083/mzaf_6233696547850644406.plus.aac.p.m4a"
+    },
+    {
+      "n": 15,
+      "title": "Mr. Clean",
+      "duration_ms": 133667,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d0/df/3f/d0df3fe7-569a-8783-741f-5fe6403c6e12/mzaf_2519156194324506210.plus.aac.p.m4a"
+    },
+    {
+      "n": 16,
+      "title": "G.M.C.",
+      "duration_ms": 213080,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/b0/9b/53b09b70-66fb-ca46-43de-64354b202371/mzaf_2879969019564118563.plus.aac.p.m4a"
+    },
+    {
+      "n": 17,
+      "title": "Untitled a.K.A. Change the Beat (Bonus Track)",
+      "duration_ms": 415453,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/26/9e/03269ed3-3d4a-80e0-e446-98df49d732c7/mzaf_10551250416840295500.plus.aac.p.m4a"
+    }
+  ]
+}
