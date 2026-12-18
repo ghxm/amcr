@@ -1,0 +1,47 @@
+{
+  "id": "1208655714",
+  "artist": "Richenel",
+  "album": "La Diferencia - EP",
+  "year": 2017,
+  "apple_music_url": "https://music.apple.com/de/album/la-diferencia-ep/1208655714",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/b2/77/0f/b2770f85-d8d4-077c-a330-89491de67078/0670579631037_cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "7f7f7f",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Autumn",
+      "duration_ms": 389087,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a4/d6/f5/a4d6f5c0-0179-807f-7dfb-4917adb40dbc/mzaf_3846809859827985148.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Slave of the Body / Mind",
+      "duration_ms": 199251,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/5a/a8/fc/5aa8fc4f-719f-fb62-8411-94604c81aa1f/mzaf_12945041059881026007.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "I Won't Bite",
+      "duration_ms": 296871,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/13/53/20135331-5f61-8585-1fd3-9b283fe81269/mzaf_5692551113897137707.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Gentle Friend",
+      "duration_ms": 268491,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2e/ea/39/2eea3964-c997-0247-4b2c-5a385f480c63/mzaf_10381814744352240683.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Baby Please",
+      "duration_ms": 198886,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/93/30/5193307a-a452-7bc5-4611-588f7b1d6eef/mzaf_13196872688698895188.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "La Diferencia",
+      "duration_ms": 243311,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b7/b9/d6/b7b9d6c4-9311-f3ea-250e-251547be0f91/mzaf_5684438530424810815.plus.aac.p.m4a"
+    }
+  ]
+}
