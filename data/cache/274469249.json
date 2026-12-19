@@ -1,0 +1,71 @@
+{
+  "id": "274469249",
+  "artist": "Aoki Takamasa",
+  "album": "PARABOLICA",
+  "year": 2006,
+  "apple_music_url": "https://music.apple.com/de/album/parabolica/274469249",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/be/2c/debe2c65-6ffa-0898-0214-ba0ea2620f95/mzi.dklkmzjy.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "000000",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "MIRABEAU",
+      "duration_ms": 332880,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/6f/62/766f623c-64e2-ba03-346d-bc682e7b263b/mzaf_10100024035243858081.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "DEGNER",
+      "duration_ms": 354787,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/51/e3/3e/51e33e6d-0b20-0db4-6f4d-885c7f25ab73/mzaf_11669206670232940603.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "ASCARI (wet_condition)",
+      "duration_ms": 334093,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/55/cb/ce55cb32-af6b-7da5-f456-06b64d9f809a/mzaf_17531242207994096294.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "ASCARI (dry_condition)",
+      "duration_ms": 389253,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/8d/e4/428de4fb-ce77-1b8f-51c7-8f0d9a1e9995/mzaf_4590310422473069950.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "I'm a Part of It",
+      "duration_ms": 353573,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/07/d6/ed07d672-7425-6090-64ac-a45fed677915/mzaf_3561714372267813616.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "PARABOLICA",
+      "duration_ms": 297747,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/3c/e1/053ce1ea-0aaa-09c5-a87d-c922d5ad61fb/mzaf_6285905748987303525.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "LESMO",
+      "duration_ms": 245680,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/62/72/2662720f-1df8-aeec-2c2e-626cd59d6db5/mzaf_2521127685278674103.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "SF_variation",
+      "duration_ms": 544987,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/1b/b7/461bb710-709e-eb2a-5ded-99ade8993bfb/mzaf_13060753297131269766.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "27th",
+      "duration_ms": 271907,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/c2/12/65c21238-efc2-9d93-0103-fe88f269655e/mzaf_7606798519352319668.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "ABBEY",
+      "duration_ms": 309093,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/53/f6/5853f621-ead8-c4f8-9066-551232d90635/mzaf_16717263415710861739.plus.aac.p.m4a"
+    }
+  ]
+}
