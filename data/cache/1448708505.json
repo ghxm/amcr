@@ -1,0 +1,89 @@
+{
+  "id": "1448708505",
+  "artist": "Der Benman",
+  "album": "L(e)'Asket",
+  "year": 2013,
+  "apple_music_url": "https://music.apple.com/de/album/l-e-asket/1448708505",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e5/a2/e0/e5a2e0b8-9aa1-0cfe-6244-8e182636b23a/cover_4062851992664.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "f7c7a4",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Intro",
+      "duration_ms": 60000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/e6/85/50/e6855021-4b33-f97b-1e32-34af2797810f/mzaf_2808235913251991793.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Sauber",
+      "duration_ms": 164078,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/64/77/d1/6477d1fa-6cd4-5580-751d-0dd70a4d44fd/mzaf_9536439925382688443.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Anfang (feat. Der Onkel & Denk)",
+      "duration_ms": 228276,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/96/79/f2/9679f25d-9ed4-27f9-f2f5-436c2dd9cf02/mzaf_6554239232490794938.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Konsequent (feat. Eloquent)",
+      "duration_ms": 205714,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/50/ef/76/50ef76ec-b567-1233-a524-d478ec4a6bcb/mzaf_1740566403996307165.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Dirne",
+      "duration_ms": 126000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/74/7d/bf/747dbf6c-af1b-9076-c94b-9b3303b14baf/mzaf_7047568747139902969.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Wer?",
+      "duration_ms": 198500,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ca/5b/ea/ca5bea65-e73d-676f-9cbd-998a134dd9df/mzaf_422204237715968940.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "2013 (feat. Yassin)",
+      "duration_ms": 163636,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/01/c4/08/01c4082b-4e0a-360f-3f73-0b6480872b3d/mzaf_4382042258828611898.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Überflieger",
+      "duration_ms": 148000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/85/88/88/85888843-1ed9-bd12-7594-f0a876c53427/mzaf_8881031120457176692.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Feuchte Keller (feat. Joe Space)",
+      "duration_ms": 130000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/77/21/b2/7721b21c-6077-6754-d2fe-ac36098a08bf/mzaf_2199001095562847014.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Der Asket",
+      "duration_ms": 173000,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/9f/d4/d3/9fd4d328-3686-856e-a802-45201660ff25/mzaf_7973165067590396050.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "Heilige Worte (feat. Zetta)",
+      "duration_ms": 190750,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/cf/ae/62/cfae622b-6981-6974-3b60-c90f336be8a9/mzaf_5445159095075221067.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "Wertvoll (feat. Tetsuo)",
+      "duration_ms": 174066,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/94/59/a5/9459a598-63b9-a328-373f-d13077b4b336/mzaf_5006240964680679263.plus.aac.p.m4a"
+    },
+    {
+      "n": 13,
+      "title": "Gkzweo",
+      "duration_ms": 148250,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/52/d4/0a/52d40ad3-f78c-70bc-e4ba-995814a03452/mzaf_4069703912314027209.plus.aac.p.m4a"
+    }
+  ]
+}
