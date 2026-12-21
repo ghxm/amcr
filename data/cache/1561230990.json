@@ -1,0 +1,65 @@
+{
+  "id": "1561230990",
+  "artist": "Shabaka and The Ancestors",
+  "album": "Wisdom of Elders",
+  "year": 2016,
+  "apple_music_url": "https://music.apple.com/de/album/wisdom-of-elders/1561230990",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/9c/a3/349ca34c-87b6-a0a3-874d-a9cb7209dbc3/5060180322892.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "231f20",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Mzwandile",
+      "duration_ms": 811035,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/53/0c/c5530c7d-3678-198c-bf53-c97c62055a5d/mzaf_11612763626288099961.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Joyous",
+      "duration_ms": 398080,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/02/37/5f02376f-8e1b-abfe-ec7a-b49e0c1bb383/mzaf_2206995328468901141.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "The Observer",
+      "duration_ms": 542272,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/f1/28/21f1286f-1bb9-8fa0-a3a7-711cd26a302f/mzaf_6132166750030035647.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "The Sea",
+      "duration_ms": 707573,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/46/6d/03466d06-49b7-ab7a-feca-7d41be59b8b5/mzaf_14771517641582460923.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "The Observed",
+      "duration_ms": 103480,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/34/4b/58344b09-330e-e3f7-349f-0103ef3c353b/mzaf_8510075053206123398.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Natty",
+      "duration_ms": 597399,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/f5/d8/72f5d8be-8ced-61a0-d2d3-ec00431b3535/mzaf_10111054212875510531.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "OBS",
+      "duration_ms": 314353,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/f2/d2/bdf2d22a-0d66-e8ca-c021-8ab7b2881129/mzaf_11285127249680234100.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Give Thanks",
+      "duration_ms": 489385,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0c/48/72/0c487262-c670-f6a0-a1e3-87f0c615fc59/mzaf_4798799186637987904.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Nguni",
+      "duration_ms": 569402,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/3f/73/343f7358-e551-39b4-21d6-927187651dd5/mzaf_10436725410193050952.plus.aac.p.m4a"
+    }
+  ]
+}
