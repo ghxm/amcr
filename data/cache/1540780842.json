@@ -1,0 +1,65 @@
+{
+  "id": "1540780842",
+  "artist": "The Thing",
+  "album": "Action Jazz",
+  "year": 2006,
+  "apple_music_url": "https://music.apple.com/de/album/action-jazz/1540780842",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/93/15/2293156d-5b30-2258-608a-744edf774200/cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "788376",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Sounds Like a Sandwich",
+      "duration_ms": 124293,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0c/38/be/0c38be35-8a83-191f-1e71-3f8cd1b29f9e/mzaf_12607256200671496739.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Chiasma",
+      "duration_ms": 298147,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/39/c1/d3/39c1d369-db5d-8c07-0b54-e5686ac9d8e9/mzaf_16254756927850642701.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Broken Shadows",
+      "duration_ms": 148667,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/3b/b5/aa3bb560-d28b-718b-2822-c919c0964632/mzaf_5309406312602658181.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Ride the Sky",
+      "duration_ms": 133413,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/2d/4e/58/2d4e586f-0bbb-b8e1-d826-662d96288a02/mzaf_2735301770798261023.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Better Living",
+      "duration_ms": 445013,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/50/ba/fb/50bafb7c-f656-4f33-7881-cc1b5f5e0d9c/mzaf_11057294828356792261.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Danny's Dream",
+      "duration_ms": 453160,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/17/ee/28/17ee28fe-2171-d6d6-b31c-904c48848741/mzaf_10320508076016876259.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "The Nut / The Light",
+      "duration_ms": 398373,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/35/6f/32/356f3256-25f9-a836-d364-4f122f253399/mzaf_12751754594316093306.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "... Through Bbq",
+      "duration_ms": 550853,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e5/46/36/e5463635-75b3-7e10-f25b-2c9d21263bf7/mzaf_15739643659470920955.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Strayhorn",
+      "duration_ms": 423947,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/26/8a/c7/268ac7b9-803f-e93e-bcbb-505e5bdaf716/mzaf_1617260624011935932.plus.aac.p.m4a"
+    }
+  ]
+}
