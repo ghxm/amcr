@@ -1,0 +1,59 @@
+{
+  "id": "1139728024",
+  "artist": "Tomaga",
+  "album": "The Shape of the Dance",
+  "year": 2016,
+  "apple_music_url": "https://music.apple.com/de/album/the-shape-of-the-dance/1139728024",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f2/b0/3c/f2b03cc2-8ae1-fa4d-87d5-2aa5602a9924/cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "0c1517",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Tuscan Metalwork",
+      "duration_ms": 238439,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/9a/77/97/9a77976c-b06c-68b7-ca15-bdf05fb7cb5c/mzaf_8721368824812133970.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Stone Comb",
+      "duration_ms": 145070,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/37/f8/19/37f819a0-5fa2-a47b-3894-96ecceb93698/mzaf_8130096798282147491.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "The Shape of the Dance",
+      "duration_ms": 355258,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview30/v4/0e/a4/66/0ea46630-660d-fb66-0e1d-97fd07a1b562/mzaf_4960220905839431233.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Scacco matto",
+      "duration_ms": 259201,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/26/2c/dd/262cdd50-2199-fd9b-d63d-cc1c8a31fb1a/mzaf_6218340621695322713.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "A Perspective with No End",
+      "duration_ms": 249584,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview60/v4/ca/4a/7b/ca4a7b3d-d920-22b2-fdfe-b7a00ff2c5f0/mzaf_6816640234370981614.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Questionable Art in Public Spaces",
+      "duration_ms": 165804,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/13/22/81/13228175-e494-a57c-bcf2-6498f90081f0/mzaf_4482802155864862732.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Four Ducks Dead",
+      "duration_ms": 282663,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/4a/0b/3f/4a0b3fe6-9740-239a-f731-47d4126831c8/mzaf_1736749655646128437.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Gonda's Dream",
+      "duration_ms": 390147,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview20/v4/fa/24/09/fa24094d-6482-8c42-17af-f2a3f473dab6/mzaf_7896516083658801801.plus.aac.p.m4a"
+    }
+  ]
+}
