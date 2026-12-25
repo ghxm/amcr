@@ -1,0 +1,83 @@
+{
+  "id": "503516632",
+  "artist": "Willis Earl Beal",
+  "album": "Acousmatic Sorcery",
+  "year": 2012,
+  "apple_music_url": "https://music.apple.com/de/album/acousmatic-sorcery/503516632",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d6/f4/15/d6f41515-4b17-cea2-09ec-d2e5a337fe1d/634904056452.png/{w}x{h}bb.jpg",
+  "artwork_bg_color": "f8f2eb",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Nepenenoyka",
+      "duration_ms": 108160,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0b/dd/b4/0bddb4c6-69a9-2430-11c9-012160db60c5/mzaf_7307135892963954627.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Take Me Away",
+      "duration_ms": 175520,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ad/2c/aa/ad2caaa2-c20f-50d6-b1fe-dd73abe1f6b0/mzaf_9465904873121806088.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Cosmic Queries",
+      "duration_ms": 333947,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/dd/7e/b7/dd7eb747-1110-724d-1ce4-c573453d67f9/mzaf_7153164759715141409.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Evening's Kiss",
+      "duration_ms": 198333,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c9/89/26/c98926e8-4caa-6633-5171-0f58b8559f63/mzaf_16282193295651195715.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Sambo Joe from the Rainbow",
+      "duration_ms": 262373,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/ad/13/a3ad13c0-fb32-4ad3-27e1-8858ae427a96/mzaf_4043564616969905078.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Ghost Robot",
+      "duration_ms": 218507,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9a/7b/82/9a7b8230-68d6-b2c8-191b-e820b8c12b25/mzaf_4873742128883391374.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Swing On Low",
+      "duration_ms": 204573,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4a/08/8d/4a088dd2-2368-a01d-971d-b2d95cdf1e48/mzaf_17230669022661597599.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Monotony",
+      "duration_ms": 237240,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/49/44/5d/49445d79-3fd6-411f-2bc3-92daf251c6c9/mzaf_14699212899899188607.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Bright Copper Noon",
+      "duration_ms": 215893,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/71/75/ea7175cf-50e0-e7d4-02dd-55d758f6d8bc/mzaf_878674858506719446.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Away My Silent Lover",
+      "duration_ms": 253800,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/55/c8/e555c87c-4b24-5040-6e9a-c0c9eecf158e/mzaf_11909877546267280926.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "Angel Chorus",
+      "duration_ms": 125813,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/07/67/30/07673031-85ab-406f-ba7c-39646641fd3f/mzaf_2979385797110400060.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "Masquerade (Bonus Track)",
+      "duration_ms": 370969,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/64/02/2b/64022b97-abc8-5dfd-3240-8e3a3881e752/mzaf_7174590645170326502.plus.aac.p.m4a"
+    }
+  ]
+}
