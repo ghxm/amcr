@@ -1,0 +1,71 @@
+{
+  "id": "1313153752",
+  "artist": "Ivo Perelman, Matthew Shipp & Joe Hertenstein",
+  "album": "Scalene",
+  "year": 2017,
+  "apple_music_url": "https://music.apple.com/de/album/scalene/1313153752",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/10/ff/3e/10ff3e65-e7ab-777d-c80a-f093a66c3de9/191773885700.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "6c6a6d",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Part 1",
+      "duration_ms": 403747,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/9e/a5/72/9ea5725d-6652-1a1f-6bf7-bb16e5503172/mzaf_1567123585299352466.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Part 2",
+      "duration_ms": 244960,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/33/c8/b2/33c8b26d-2f53-b01b-5bb5-b7237a0a2e75/mzaf_2950418464448328101.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Part 3",
+      "duration_ms": 233907,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/9e/fa/a8/9efaa83d-17ae-5d39-61c1-eca87891005b/mzaf_5727595187041984336.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Part 4",
+      "duration_ms": 401773,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/1e/cc/10/1ecc1030-0b80-6949-45fb-24ee629e4501/mzaf_4166129073213049014.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Part 5",
+      "duration_ms": 254880,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/d8/57/7b/d8577b46-61fc-1c63-00e9-5c69ca51b312/mzaf_7826642434899162999.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Part 6",
+      "duration_ms": 274907,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ce/a4/fa/cea4fa23-cf0e-0275-a296-9f1de3c17ab6/mzaf_6059234755409365995.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Part 7",
+      "duration_ms": 355200,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview118/v4/ed/c4/98/edc49846-2e3c-b85a-200a-2ffc18090d77/mzaf_7708575092532978802.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Part 8",
+      "duration_ms": 319227,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/4c/62/29/4c622904-f12b-a3d7-224b-39e2aea35065/mzaf_2623637292130228457.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Part 9",
+      "duration_ms": 207840,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/a8/d5/0b/a8d50b62-8acd-f7df-5d1f-2e7f787f0c0a/mzaf_1863503487324168661.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Part 10",
+      "duration_ms": 323173,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/cc/f1/2f/ccf12fff-e8c8-a2fa-f0d7-ef3e26718ca3/mzaf_9065046528953740972.plus.aac.p.m4a"
+    }
+  ]
+}
