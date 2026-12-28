@@ -1,0 +1,65 @@
+{
+  "id": "705912557",
+  "artist": "Mika Vainio & Ø",
+  "album": "Konstellaatio",
+  "year": 2014,
+  "apple_music_url": "https://music.apple.com/de/album/konstellaatio/705912557",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/6d/0d/d1/6d0dd114-d89d-96b2-f499-8ffc932e2e76/5050580600621.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "090908",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Otava",
+      "duration_ms": 471773,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/9b/f3/1b9bf305-6135-979c-40da-c8d95b2d9a82/mzaf_16217870089699413909.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Syvyydessä Kimallus",
+      "duration_ms": 464880,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c6/a0/7b/c6a07ba3-cc58-f125-8efc-dc8302acdadb/mzaf_9526998318148351656.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Kesäyön Haltijat",
+      "duration_ms": 408133,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/24/55/fd/2455fdcb-811c-c9a7-79c8-c23f01ab6771/mzaf_2490197406280411627.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Neutronit",
+      "duration_ms": 299080,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7c/4a/96/7c4a960d-7222-431a-0de4-21c0b4fcf889/mzaf_12940452713584587207.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Elämän Puu",
+      "duration_ms": 596520,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/66/37/e3/6637e33c-cded-fc97-a507-2208a553ef45/mzaf_17785989493280840694.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Talvipäiva, Vanha Motelli",
+      "duration_ms": 580427,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/40/7c/31/407c3159-54b8-8263-fcfb-3d814f736601/mzaf_13192803395919281642.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Metsän Sydän",
+      "duration_ms": 320333,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/31/61/1c/31611c5d-e299-f6e6-c144-34e0d601cc7f/mzaf_11845366472524772303.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Syvänteessä Pukinjalkaisen",
+      "duration_ms": 410840,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/95/ef/18/95ef18dc-98c5-ca55-6ae0-7895fd9ceb6d/mzaf_2596174550697863620.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Takaisin",
+      "duration_ms": 421080,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/09/10/86/09108659-b485-44e2-c7ae-92505515cc9b/mzaf_17310364913706508747.plus.aac.p.m4a"
+    }
+  ]
+}
