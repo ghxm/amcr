@@ -1,0 +1,17 @@
+{
+  "id": "1228801460",
+  "artist": "Saint Cava",
+  "album": "Deeper - Single",
+  "year": 2017,
+  "apple_music_url": "https://music.apple.com/de/album/deeper-single/1228801460",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/65/a5/14/65a514c0-207e-3e79-5d08-2304568eae68/cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "e7e7e7",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Deeper",
+      "duration_ms": 196031,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9b/b6/fa/9bb6faa8-8392-b6ca-8a01-4e7482ed69ee/mzaf_10446951974234370079.plus.aac.p.m4a"
+    }
+  ]
+}
