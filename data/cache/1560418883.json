@@ -1,0 +1,71 @@
+{
+  "id": "1560418883",
+  "artist": "Loscil",
+  "album": "Clara",
+  "year": 2021,
+  "apple_music_url": "https://music.apple.com/de/album/clara/1560418883",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/45/ba/0945ba77-6fea-5bd9-711b-aa22c1280373/796441823123.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "000000",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Lux",
+      "duration_ms": 340837,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/54/2d/cb/542dcb78-f30d-ad52-fe08-3c6978079faf/mzaf_15407512137698437528.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Lumina",
+      "duration_ms": 372931,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/6c/4e/13/6c4e13e0-76c9-1e6e-184b-b0a51a86fdb4/mzaf_12024143763336804844.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Lucida",
+      "duration_ms": 344934,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/81/0a/a2/810aa238-c724-c9fd-66f1-305f261889fa/mzaf_7086185250498352105.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Stella",
+      "duration_ms": 608711,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/93/00/d9/9300d9dd-c809-376e-1126-27afd32e5284/mzaf_2335597556268833924.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Vespera",
+      "duration_ms": 361854,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/88/93/c4/8893c489-5a16-cc66-6b6b-7a56cd23a83c/mzaf_1633346208461086710.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Sol",
+      "duration_ms": 304650,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/86/d6/9b/86d69bd1-d040-6a02-1c26-71ba6b5071a3/mzaf_14070164581886771602.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Aura",
+      "duration_ms": 512376,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/9f/79/3c/9f793caf-c427-8a6a-0a20-e0a13301fbbe/mzaf_7946948709593793798.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Flamma",
+      "duration_ms": 364185,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/e6/1b/bc/e61bbc22-3cc0-7a31-89ca-c988cc97f29a/mzaf_8125097461662437894.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Orta",
+      "duration_ms": 438558,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/c5/37/9a/c5379ad2-ee7e-971b-282a-4eebd9e7991c/mzaf_4795731758590105741.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Clara",
+      "duration_ms": 551351,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/30/08/57/3008574e-9e14-3658-9e23-616de5a42c1b/mzaf_17611867383944959202.plus.aac.p.m4a"
+    }
+  ]
+}
