@@ -1,0 +1,71 @@
+{
+  "id": "1894869245",
+  "artist": "Cate Kennan",
+  "album": "Shadows",
+  "year": 2026,
+  "apple_music_url": "https://music.apple.com/de/album/shadows/1894869245",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/27/f9/bf27f933-ebb0-6711-d56e-a66d9b55de5b/796441825325.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "000000",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "The Lone West",
+      "duration_ms": 99293,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/e1/d3/aee1d386-09b6-36bd-dce0-96799133a026/mzaf_8538211986731880111.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Shadows",
+      "duration_ms": 141531,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/dd/e2/b4dde273-332a-a7db-e302-e8d1ad64853c/mzaf_17541580375758321350.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Moonlight",
+      "duration_ms": 164737,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/d6/1b/8bd61bdb-3a39-5239-5685-40384551f4fc/mzaf_13899793872045042305.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Reverie",
+      "duration_ms": 221444,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/98/e9/af98e988-d0b4-35c3-1f00-fcba1d3f7cc9/mzaf_8216107325660136870.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Romantic Strings",
+      "duration_ms": 206613,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/23/37/0423370f-94cc-4b18-d6e0-3b38ac27b5eb/mzaf_1131274745137569163.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Devil's Hour",
+      "duration_ms": 174555,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/8d/50/758d50b7-ea78-43c8-c3bf-b0811f1ac270/mzaf_7140888286282750241.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "The Lone West II",
+      "duration_ms": 159827,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/ed/fd/27edfd94-353c-a3dd-6b3b-3246a3d9c1b9/mzaf_4149555637151918264.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "So Far Away",
+      "duration_ms": 359540,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/9b/95/9a9b95b9-50bb-d104-3350-34b0ff0e81b1/mzaf_3705317390611274843.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Rain",
+      "duration_ms": 144057,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/d0/68/18d068d4-68b8-e0ab-b36b-57051848e181/mzaf_13949933380257181022.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Calling",
+      "duration_ms": 301330,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/34/71/f0347171-b518-26ad-53a6-c68c98ebd647/mzaf_4836138419191033767.plus.aac.p.m4a"
+    }
+  ]
+}
