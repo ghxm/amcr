@@ -1,0 +1,89 @@
+{
+  "id": "1069304443",
+  "artist": "Ulrich Troyer",
+  "album": "Rose de Shiraz",
+  "year": 2003,
+  "apple_music_url": "https://music.apple.com/de/album/rose-de-shiraz/1069304443",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/1d/ed/ca/1dedca33-0db3-b8ed-640c-5936e076f141/9120047339213.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "feffe2",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Tellerwäschermillionär",
+      "duration_ms": 139587,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/7e/6b/8f/7e6b8f34-6d14-6dcf-9ece-a9eb5c1d79c1/mzaf_629804067296973604.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Je T'aime",
+      "duration_ms": 315227,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/f4/41/d6/f441d6c9-03ca-f3cd-dfa6-38f158aa5c32/mzaf_1162990071857732498.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Shirin",
+      "duration_ms": 246947,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/43/26/55/4326551d-8974-68c9-bd6a-a35e6c5805c7/mzaf_3369466972698361830.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Muhallebi",
+      "duration_ms": 228333,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/d2/c0/7c/d2c07c99-ce91-af5e-263b-305d5a9e1cc6/mzaf_2105084428131417277.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Teddystep",
+      "duration_ms": 311253,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/05/a7/b7/05a7b7d3-5e91-8494-149c-a02c29789928/mzaf_8756185666716663848.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Romantic Dinner",
+      "duration_ms": 221107,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/10/bf/42/10bf4248-2be2-426c-78a6-48fbd4f1783e/mzaf_8284847670646826684.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Brunnenmarktremix: Sirine",
+      "duration_ms": 241987,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/f4/44/d6/f444d630-9d4e-804f-5668-fd0a788b57de/mzaf_8644681855864690461.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Erdbeeren",
+      "duration_ms": 299920,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/cc/5e/bc/cc5ebc6c-8c15-689b-98cc-cf82f7c85e7d/mzaf_6054371470004678316.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Tre Elefanti Danzanti",
+      "duration_ms": 92040,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/0b/c0/0c/0bc00ccf-34e4-28f4-327b-1ee1d2f2715d/mzaf_814846199125858518.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Suye Man",
+      "duration_ms": 180707,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/13/72/8b/13728b41-2e24-d89b-4ee6-5006a2b42371/mzaf_2454036845407039320.plus.aac.p.m4a"
+    },
+    {
+      "n": 11,
+      "title": "Sono a Cozze",
+      "duration_ms": 205507,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/85/e2/1f/85e21f1c-224a-e306-dd59-336c8452f5e0/mzaf_304674096313088916.plus.aac.p.m4a"
+    },
+    {
+      "n": 12,
+      "title": "Adoro Il Calcio",
+      "duration_ms": 160307,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/7f/dc/3f/7fdc3ffa-2ab4-173b-7c31-aba2f85a7229/mzaf_3176066444467365159.plus.aac.p.m4a"
+    },
+    {
+      "n": 13,
+      "title": "Tellerwäschermillionär (Reprise)",
+      "duration_ms": 217493,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/Music69/v4/26/99/31/269931d6-484c-f959-1b80-74b33923bcdd/mzaf_7473271064134259554.plus.aac.p.m4a"
+    }
+  ]
+}
