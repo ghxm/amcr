@@ -1,0 +1,71 @@
+{
+  "id": "1738484001",
+  "artist": "Groundation",
+  "album": "Young Tree",
+  "year": 1999,
+  "apple_music_url": "https://music.apple.com/de/album/young-tree/1738484001",
+  "artwork_url_template": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/10/e7/a110e7c6-0c0f-14d9-0c9f-2c4bfbdd5497/3663729302731_cover.jpg/{w}x{h}bb.jpg",
+  "artwork_bg_color": "a9afac",
+  "tracks": [
+    {
+      "n": 1,
+      "title": "Long, Long Ago",
+      "duration_ms": 410933,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/1d/06/631d0686-e914-88c2-0722-25e3e5d7c59d/mzaf_4618349663252339467.plus.aac.p.m4a"
+    },
+    {
+      "n": 2,
+      "title": "Glory to the Kings",
+      "duration_ms": 431160,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/7b/f9/bc7bf910-c31d-3e6a-7399-cd6c07b573dd/mzaf_11747771843389229318.plus.aac.p.m4a"
+    },
+    {
+      "n": 3,
+      "title": "Confusing Situation",
+      "duration_ms": 293627,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/94/63/729463bc-6e38-55f5-3c92-ea6268dc3b03/mzaf_16140020057893020504.plus.aac.p.m4a"
+    },
+    {
+      "n": 4,
+      "title": "Congress Man",
+      "duration_ms": 255587,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/17/96/331796e3-b6ff-f54e-37f9-0accccd35c7d/mzaf_9824280136376485362.plus.aac.p.m4a"
+    },
+    {
+      "n": 5,
+      "title": "Craven Fe' Dead",
+      "duration_ms": 328547,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/52/10/31521079-0dfd-6fb6-ab8d-40ddc732fef9/mzaf_16215921423560856838.plus.aac.p.m4a"
+    },
+    {
+      "n": 6,
+      "title": "Dream",
+      "duration_ms": 339147,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/c3/7d/81c37d62-89f2-1466-e3b6-1bef575c264d/mzaf_10348254230750173146.plus.aac.p.m4a"
+    },
+    {
+      "n": 7,
+      "title": "Young Tree",
+      "duration_ms": 355933,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/fc/17/4bfc179a-0d06-3b80-0577-cb60948f87f7/mzaf_11939634365379431292.plus.aac.p.m4a"
+    },
+    {
+      "n": 8,
+      "title": "Vibes Alive",
+      "duration_ms": 329933,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/09/8b/6b098b3a-1469-a181-5585-2417a8f631b3/mzaf_7662355141026041762.plus.aac.p.m4a"
+    },
+    {
+      "n": 9,
+      "title": "Groundation Chant",
+      "duration_ms": 409653,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/e8/1c/0ee81c85-30b2-df90-e20c-b18cf118cf6b/mzaf_4240796783812244645.plus.aac.p.m4a"
+    },
+    {
+      "n": 10,
+      "title": "Grounding Dub",
+      "duration_ms": 412720,
+      "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/d6/5d/edd65da6-5105-7fc1-44d2-3e1da5fb915a/mzaf_14982217020129845721.plus.aac.p.m4a"
+    }
+  ]
+}
